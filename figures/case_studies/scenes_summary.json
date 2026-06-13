@@ -1,0 +1,50 @@
+[
+  {
+    "scene": 0,
+    "test_idx": 459,
+    "snr_db": 5.130816459655762,
+    "n_targets": 1,
+    "cfar_n_detections": 5,
+    "unet_n_detections": 4
+  },
+  {
+    "scene": 1,
+    "test_idx": 426,
+    "snr_db": 9.283794403076172,
+    "n_targets": 1,
+    "cfar_n_detections": 6,
+    "unet_n_detections": 7
+  },
+  {
+    "scene": 2,
+    "test_idx": 252,
+    "snr_db": 13.631885528564453,
+    "n_targets": 1,
+    "cfar_n_detections": 4,
+    "unet_n_detections": 6
+  },
+  {
+    "scene": 3,
+    "test_idx": 12,
+    "snr_db": 17.57484245300293,
+    "n_targets": 3,
+    "cfar_n_detections": 11,
+    "unet_n_detections": 22
+  },
+  {
+    "scene": 4,
+    "test_idx": 314,
+    "snr_db": 21.477060317993164,
+    "n_targets": 2,
+    "cfar_n_detections": 4,
+    "unet_n_detections": 15
+  },
+  {
+    "scene": 5,
+    "test_idx": 455,
+    "snr_db": 24.93894386291504,
+    "n_targets": 3,
+    "cfar_n_detections": 11,
+    "unet_n_detections": 13
+  }
+]

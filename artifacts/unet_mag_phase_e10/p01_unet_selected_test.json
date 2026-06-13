@@ -1,0 +1,41 @@
+{
+  "kind": "p01_unet",
+  "split": "test",
+  "data_path": "data\\det_test.h5",
+  "checkpoint": "artifacts/unet_mag_phase_e10/best_model.pt",
+  "input_mode": "mag_phase",
+  "selected_policy": {
+    "tp": 3799,
+    "fp": 1774,
+    "fn": 1597,
+    "tn": 6546430,
+    "Pd": 0.7040400296515807,
+    "Pfa": 0.0002709139788558817,
+    "Precision": 0.6816795262874451,
+    "F1": 0.6926793690811882,
+    "target_detected": 847,
+    "target_total": 1080,
+    "target_recall": 0.7842592592591866,
+    "threshold": 0.95,
+    "n_eval": 512,
+    "false_alarms_per_rdm": 3.46484375
+  },
+  "results": [
+    {
+      "tp": 3799,
+      "fp": 1774,
+      "fn": 1597,
+      "tn": 6546430,
+      "Pd": 0.7040400296515807,
+      "Pfa": 0.0002709139788558817,
+      "Precision": 0.6816795262874451,
+      "F1": 0.6926793690811882,
+      "target_detected": 847,
+      "target_total": 1080,
+      "target_recall": 0.7842592592591866,
+      "threshold": 0.95,
+      "n_eval": 512,
+      "false_alarms_per_rdm": 3.46484375
+    }
+  ]
+}

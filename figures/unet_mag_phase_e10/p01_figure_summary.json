@@ -1,0 +1,47 @@
+{
+  "figures": [
+    "p01_verified_pd_pfa_curve.png",
+    "p01_verified_metric_table.png"
+  ],
+  "figure_note": "curves show validation sweeps; star markers and table show test split outcomes for the selected detector settings",
+  "cfar_test": {
+    "tp": 2957,
+    "fp": 1330,
+    "fn": 2439,
+    "tn": 6546874,
+    "Pd": 0.5479985174203011,
+    "Pfa": 0.00020310912732712664,
+    "Precision": 0.689759738745027,
+    "F1": 0.6107611277003075,
+    "target_detected": 815,
+    "target_total": 1080,
+    "target_recall": 0.7546296296295597,
+    "guard": [
+      1,
+      1
+    ],
+    "train": [
+      4,
+      4
+    ],
+    "pfa_design": 1e-05,
+    "n_eval": 512,
+    "false_alarms_per_rdm": 2.59765625
+  },
+  "unet_test": {
+    "tp": 3799,
+    "fp": 1774,
+    "fn": 1597,
+    "tn": 6546430,
+    "Pd": 0.7040400296515807,
+    "Pfa": 0.0002709139788558817,
+    "Precision": 0.6816795262874451,
+    "F1": 0.6926793690811882,
+    "target_detected": 847,
+    "target_total": 1080,
+    "target_recall": 0.7842592592591866,
+    "threshold": 0.95,
+    "n_eval": 512,
+    "false_alarms_per_rdm": 3.46484375
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "p01_cfar",
+  "split": "test",
+  "data_path": "data\\det_test.h5",
+  "selected_policy": {
+    "tp": 2957,
+    "fp": 1330,
+    "fn": 2439,
+    "tn": 6546874,
+    "Pd": 0.5479985174203011,
+    "Pfa": 0.00020310912732712664,
+    "Precision": 0.689759738745027,
+    "F1": 0.6107611277003075,
+    "target_detected": 815,
+    "target_total": 1080,
+    "target_recall": 0.7546296296295597,
+    "guard": [
+      1,
+      1
+    ],
+    "train": [
+      4,
+      4
+    ],
+    "pfa_design": 1e-05,
+    "n_eval": 512,
+    "false_alarms_per_rdm": 2.59765625
+  },
+  "results": [
+    {
+      "tp": 2957,
+      "fp": 1330,
+      "fn": 2439,
+      "tn": 6546874,
+      "Pd": 0.5479985174203011,
+      "Pfa": 0.00020310912732712664,
+      "Precision": 0.689759738745027,
+      "F1": 0.6107611277003075,
+      "target_detected": 815,
+      "target_total": 1080,
+      "target_recall": 0.7546296296295597,
+      "guard": [
+        1,
+        1
+      ],
+      "train": [
+        4,
+        4
+      ],
+      "pfa_design": 1e-05,
+      "n_eval": 512,
+      "false_alarms_per_rdm": 2.59765625
+    }
+  ]
+}
